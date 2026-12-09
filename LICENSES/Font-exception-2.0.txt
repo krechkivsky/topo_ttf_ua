@@ -1,0 +1,17 @@
+Font exception 2.0
+Full name
+Font exception 2.0
+
+Short identifier
+Font-exception-2.0
+
+Other web pages for this exception
+http://www.gnu.org/licenses/gpl-faq.html#FontException
+Notes
+Typically used with GPL-2.0-only or GPL-2.0-or-later
+
+Text
+Text in italicized blue is omittable (see Matching Guidelines B.3.5). License or exception text will match to the text for the specified identifier if it either includes or excludes this omittable text.
+
+Text in red is replaceable (see Matching Guidelines B.3.4). License or exception text will match to the text for the specified identifier if it includes a permitted variant of this replaceable text. The permitted variants can be found in the corresponding regular expression as shown in title text visible by hovering over the red text.
+As a special exception, if you create a document which uses this font, and embed this font or unaltered portions of this font into the document, this font does not by itself cause the resulting document to be covered by the GNU General Public License. This exception does not however invalidate any other reasons why the document might be covered by the GNU General Public License. If you modify this font, you may extend this exception to your version of the font, but you are not obligated to do so. If you do not wish to do so, delete this exception statement from your version.
