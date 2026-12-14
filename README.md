@@ -46,5 +46,4 @@ The full text of the exception is available in:
 
 [LICENSES/Font-exception-2.0.txt](LICENSES/Font-exception-2.0.txt)
 
-The font embedding exception applies to the font files and their derivatives for which this exception is retained. It does not change the licensing terms of other project components, including source code and development tools.
-
+The font embedding exception applies to the font files and their derivatives for which this exception is retained. It does not change the licensing terms of other project components, including source code and development tools
